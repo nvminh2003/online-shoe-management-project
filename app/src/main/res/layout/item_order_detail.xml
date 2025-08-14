@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:elevation="2dp">
+
+    <!-- Hình ảnh sản phẩm -->
+    <ImageView
+        android:id="@+id/itemImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="12dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_avartar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Tên sản phẩm -->
+    <TextView
+        android:id="@+id/item_cart_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Tên sản phẩm"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginStart="12dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        app:layout_constraintStart_toEndOf="@id/itemImage"
+        app:layout_constraintEnd_toStartOf="@id/item_quantity"
+        app:layout_constraintTop_toTopOf="@id/itemImage" />
+
+    <!-- Số lượng: -->
+    <TextView
+        android:id="@+id/item_quantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SL:"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@+id/item_cart_quantity"
+        app:layout_constraintTop_toTopOf="@+id/itemImage" />
+
+    <!-- Giá trị số lượng -->
+    <TextView
+        android:id="@+id/item_cart_quantity"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/itemImage" />
+
+    <!-- Kích thước -->
+    <TextView
+        android:id="@+id/itemSize"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Size: M"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="12dp"
+        android:textSize="13sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintTop_toBottomOf="@id/item_cart_name"
+        app:layout_constraintStart_toEndOf="@id/itemImage" />
+
+    <!-- Màu sắc -->
+    <TextView
+        android:id="@+id/itemColor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Màu: Đỏ"
+        android:textSize="13sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintTop_toBottomOf="@id/item_cart_name"
+        app:layout_constraintStart_toEndOf="@id/itemSize"
+        app:layout_constraintBaseline_toBaselineOf="@id/itemSize"
+        android:layout_marginStart="8dp" />
+
+    <!-- Giá -->
+    <TextView
+        android:id="@+id/item_cart_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="100.000 ₫"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="12dp"
+        android:textColor="@android:color/holo_red_dark"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/itemSize"
+        app:layout_constraintStart_toEndOf="@id/itemImage" />
+
+    <!-- Nút đánh giá -->
+    <Button
+        android:id="@+id/ratingBtn"
+        android:layout_width="198dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="@android:color/holo_orange_light"
+        android:text="Đánh giá"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/itemImage" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

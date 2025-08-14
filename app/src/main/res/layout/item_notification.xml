@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="@drawable/notification_selector"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_marginBottom="10dp">
+
+    <!-- Notification Icon with Green Color -->
+    <ImageView
+        android:id="@+id/imgNotificationIcon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@android:drawable/ic_dialog_info"
+        app:tint="#4CAF50"
+        android:layout_marginEnd="10dp" />
+
+    <!-- Text and Image Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Notification Title -->
+        <TextView
+            android:id="@+id/txtNotificationTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tiêu đề"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Notification Message -->
+        <TextView
+            android:id="@+id/txtNotificationMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nội dung"
+            android:textSize="16sp"
+            android:paddingTop="5dp" />
+
+        <!-- Timestamp -->
+        <TextView
+            android:id="@+id/txtNotificationTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Timestamp"
+            android:textStyle="italic"
+            android:textSize="14sp"
+            android:textColor="#888"/>
+
+        <!-- Notification Image with rounded corners and shadow -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgNotification"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:contentDescription="Notification Image"
+            android:scaleType="centerCrop"
+            android:paddingTop="5dp"
+            app:shapeAppearanceOverlay="@style/RoundedCorners"
+            app:cardElevation="4dp"/>
+
+    </LinearLayout>
+</LinearLayout>
